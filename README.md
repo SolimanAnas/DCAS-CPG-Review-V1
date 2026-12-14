@@ -6,3 +6,7 @@ Independent educational review tool.
 For study purposes only.
 
 © 2025 Soliman Anas
+
+## Screenshot
+
+![DCAS CPG review platform with course preparation, Prometric practice, and EMS tools](docs/screenshots/review-platform.jpg)
